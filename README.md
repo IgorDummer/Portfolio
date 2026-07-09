@@ -2,7 +2,7 @@
 
 One-page CV / portfolio site for **Igor Dummer**, Fullstack Developer.
 
-🔗 Live: _(add your Vercel URL here)_
+🔗 Live: https://igordummer.vercel.app
 
 ## Features
 
