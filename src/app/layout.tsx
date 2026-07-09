@@ -39,6 +39,19 @@ export const metadata: Metadata = {
     "Espírito Santo",
   ],
   authors: [{ name: profile.name }],
+  alternates: {
+    canonical: siteUrl,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     type: "profile",
     locale: "en_US",
@@ -57,6 +70,33 @@ export const metadata: Metadata = {
   },
 };
 
+// Structured data so Google can render a rich "person" result.
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  jobTitle: profile.title.en,
+  url: siteUrl,
+  image: `${siteUrl}${profile.photo}`,
+  email: `mailto:${profile.email}`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Cariacica",
+    addressRegion: "ES",
+    addressCountry: "BR",
+  },
+  sameAs: [profile.github, profile.linkedin],
+  knowsAbout: [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "C# / .NET",
+    "REST APIs",
+    "Front-end development",
+    "Fullstack development",
+  ],
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -67,6 +107,10 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider>
           <LanguageProvider>{children}</LanguageProvider>
         </ThemeProvider>
