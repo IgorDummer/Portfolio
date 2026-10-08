@@ -236,6 +236,16 @@ export const skillGroups: SkillGroupData[] = [
 // Selected work. Each entry links to the live site. Edit freely.
 export const projects: Project[] = [
   {
+    title: "Carta de Corso",
+    description: {
+      pt: "Jogo de tabuleiro de rotas marítimas no Caribe pirata, para 2 ou 3 jogadores. Mapa SVG desenhado à mão, motor de regras puro testado com centenas de partidas simuladas, adversários com IA e modo online com salas por convite.",
+      en: "Pirate Caribbean sea-route board game for 2 or 3 players. Hand-drawn SVG map, a pure rules engine tested against hundreds of simulated games, AI opponents and an online mode with invite-link rooms.",
+    },
+    tags: ["JavaScript", "SVG", "Node.js", "Redis", "IA"],
+    url: "https://carta-de-corso.vercel.app/",
+    year: "2026",
+  },
+  {
     title: "Isabella Gervásio",
     description: {
       pt: "Site institucional para psicóloga clínica: landing page responsiva com foco em conversão, agendamento via WhatsApp e boas práticas de SEO.",
