@@ -58,22 +58,32 @@ function ProjectCard({ project }: { project: Project }) {
           className="relative w-full overflow-hidden"
           style={{ aspectRatio: `${DESIGN_W} / ${DESIGN_H}` }}
         >
-          <iframe
-            src={project.url}
-            title={project.title}
-            tabIndex={-1}
-            aria-hidden
-            loading="lazy"
-            scrolling="no"
-            referrerPolicy="no-referrer"
-            sandbox="allow-scripts allow-same-origin"
-            className="pointer-events-none absolute left-0 top-0 origin-top-left border-0"
-            style={{
-              width: DESIGN_W,
-              height: DESIGN_H,
-              transform: `scale(${scale})`,
-            }}
-          />
+          {project.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={project.image}
+              alt=""
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover object-top"
+            />
+          ) : (
+            <iframe
+              src={project.url}
+              title={project.title}
+              tabIndex={-1}
+              aria-hidden
+              loading="lazy"
+              scrolling="no"
+              referrerPolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin"
+              className="pointer-events-none absolute left-0 top-0 origin-top-left border-0"
+              style={{
+                width: DESIGN_W,
+                height: DESIGN_H,
+                transform: `scale(${scale})`,
+              }}
+            />
+          )}
           {/* Click shield so the whole card stays a single link */}
           <span className="absolute inset-0" />
         </div>

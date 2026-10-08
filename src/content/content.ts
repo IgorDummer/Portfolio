@@ -27,6 +27,7 @@ export type Project = {
   description: Localized;
   tags: string[];
   url: string; // live site
+  image?: string; // static preview instead of the live iframe
   year?: string;
 };
 
@@ -243,6 +244,7 @@ export const projects: Project[] = [
     },
     tags: ["JavaScript", "SVG", "Node.js", "Redis", "IA"],
     url: "https://carta-de-corso.vercel.app/",
+    image: "/projects/carta-de-corso.webp",
     year: "2026",
   },
   {
