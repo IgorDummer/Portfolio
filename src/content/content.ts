@@ -43,7 +43,7 @@ export const profile = {
     pt: "Cariacica, Espírito Santo — Brasil",
     en: "Cariacica, Espírito Santo — Brazil",
   } as Localized,
-  photo: "/profile_photo.webp",
+  photo: "/igor-dummer.webp",
   email: "igorwdummer@outlook.com",
   github: "https://github.com/IgorDummer",
   linkedin: "https://www.linkedin.com/in/igor-dummer/",
