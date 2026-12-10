@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   description: about.en,
   keywords: [
     "Igor Dummer",
-    "Desenvolvedor Fullstack",
+    "Desenvolvedor Front-end",
     "React",
     "TypeScript",
     "Node.js",
@@ -92,7 +92,6 @@ const personJsonLd = {
     "Node.js",
     "REST APIs",
     "Front-end development",
-    "Fullstack development",
   ],
 };
 

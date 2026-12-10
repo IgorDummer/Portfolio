@@ -1,6 +1,6 @@
 # Igor Dummer — Portfolio
 
-One-page CV / portfolio site for **Igor Dummer**, Fullstack Developer.
+One-page CV / portfolio site for **Igor Dummer**, Front-end Developer.
 
 🔗 Live: https://igordummer.vercel.app
 

@@ -36,8 +36,8 @@ export type NavItem = { id: string; label: Localized };
 export const profile = {
   name: "Igor Dummer",
   title: {
-    pt: "Desenvolvedor Fullstack",
-    en: "Fullstack Developer",
+    pt: "Desenvolvedor Front-end",
+    en: "Front-end Developer",
   } as Localized,
   location: {
     pt: "Cariacica, Espírito Santo — Brasil",
@@ -61,8 +61,8 @@ export const hero = {
 };
 
 export const about: Localized = {
-  pt: "Desenvolvedor Fullstack com experiência na construção de aplicações web escaláveis usando React, TypeScript e Node.js. Na IndustriALL, atuo no front-end de uma plataforma corporativa: lidero tecnicamente o time, desenvolvo interfaces e proponho melhorias de arquitetura. Também participo do levantamento de requisitos, da prototipação (Figma, Excalidraw) e de reuniões com clientes, e uso agentes de IA para automatizar processos de desenvolvimento.",
-  en: "Fullstack Developer experienced in building scalable web applications with React, TypeScript and Node.js. At IndustriALL I work on the front-end of an enterprise platform: I lead the team technically, develop interfaces and propose architecture improvements. I also take part in requirements gathering, prototyping (Figma, Excalidraw) and client meetings, and use AI agents to automate development processes.",
+  pt: "Desenvolvedor Front-end com experiência na construção de aplicações web escaláveis usando React, TypeScript e Node.js. Na IndustriALL, atuo no front-end de uma plataforma corporativa: lidero tecnicamente o time, desenvolvo interfaces e proponho melhorias de arquitetura. Também participo do levantamento de requisitos, da prototipação (Figma, Excalidraw) e de reuniões com clientes, e uso agentes de IA para automatizar processos de desenvolvimento.",
+  en: "Front-end Developer experienced in building scalable web applications with React, TypeScript and Node.js. At IndustriALL I work on the front-end of an enterprise platform: I lead the team technically, develop interfaces and propose architecture improvements. I also take part in requirements gathering, prototyping (Figma, Excalidraw) and client meetings, and use AI agents to automate development processes.",
 };
 
 export const experience: ExperienceEntry[] = [
