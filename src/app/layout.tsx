@@ -90,7 +90,6 @@ const personJsonLd = {
     "React",
     "TypeScript",
     "Node.js",
-    "C# / .NET",
     "REST APIs",
     "Front-end development",
     "Fullstack development",

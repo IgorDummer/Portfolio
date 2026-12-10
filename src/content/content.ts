@@ -51,8 +51,8 @@ export const profile = {
 
 export const hero = {
   tagline: {
-    pt: "Construo interfaces e APIs para sistemas corporativos com React, TypeScript e Node.js.",
-    en: "I build interfaces and APIs for enterprise systems with React, TypeScript and Node.js.",
+    pt: "Construo interfaces para sistemas corporativos com React e TypeScript.",
+    en: "I build interfaces for enterprise systems with React and TypeScript.",
   } as Localized,
   prompt: {
     pt: "whoami",
@@ -61,8 +61,8 @@ export const hero = {
 };
 
 export const about: Localized = {
-  pt: "Desenvolvedor Fullstack com experiência na construção de aplicações web escaláveis usando React, TypeScript, Node.js e C# (.NET). Atuo na IndustriALL desenvolvendo interfaces e APIs para sistemas corporativos, com foco em usabilidade, performance e código escalável. Participo de levantamento de requisitos, documentação técnica e prototipação (Figma, Excalidraw), integrando front-end e back-end via APIs REST em times ágeis.",
-  en: "Fullstack Developer experienced in building scalable web applications with React, TypeScript, Node.js and C# (.NET). At IndustriALL I develop interfaces and APIs for enterprise systems, focused on usability, performance and maintainable code. I take part in requirements gathering, technical documentation and prototyping (Figma, Excalidraw), integrating front-end and back-end through REST APIs in agile teams.",
+  pt: "Desenvolvedor Fullstack com experiência na construção de aplicações web escaláveis usando React, TypeScript e Node.js. Na IndustriALL, atuo no front-end de uma plataforma corporativa: lidero tecnicamente o time, desenvolvo interfaces e proponho melhorias de arquitetura. Também participo do levantamento de requisitos, da prototipação (Figma, Excalidraw) e de reuniões com clientes, e uso agentes de IA para automatizar processos de desenvolvimento.",
+  en: "Fullstack Developer experienced in building scalable web applications with React, TypeScript and Node.js. At IndustriALL I work on the front-end of an enterprise platform: I lead the team technically, develop interfaces and propose architecture improvements. I also take part in requirements gathering, prototyping (Figma, Excalidraw) and client meetings, and use AI agents to automate development processes.",
 };
 
 export const experience: ExperienceEntry[] = [
@@ -76,34 +76,41 @@ export const experience: ExperienceEntry[] = [
     location: { pt: "Vitória, ES · Híbrido", en: "Vitória, ES · Hybrid" },
     bullets: [
       {
-        pt: "Interfaces web para sistemas corporativos (React, TypeScript/JavaScript)",
-        en: "Web interfaces for enterprise systems (React, TypeScript/JavaScript)",
+        pt: "Interfaces web para sistemas corporativos (React, TypeScript/JavaScript), integradas a APIs REST",
+        en: "Web interfaces for enterprise systems (React, TypeScript/JavaScript), integrated with REST APIs",
       },
       {
-        pt: "APIs e serviços back-end em C# (.NET) para os módulos das interfaces",
-        en: "Back-end APIs and services in C# (.NET) for the interface modules",
+        pt: "Liderança técnica do time de front-end e orientação de desenvolvedores",
+        en: "Technical leadership of the front-end team and developer mentoring",
       },
       {
-        pt: "Levantamento e análise de requisitos junto às áreas de negócio",
-        en: "Requirements gathering and analysis with business teams",
+        pt: "Estudos e propostas de refatoração, componentes reutilizáveis e padronização da plataforma",
+        en: "Refactoring studies and proposals, reusable components and platform standardization",
       },
       {
-        pt: "Protótipos de interface (Figma, Excalidraw)",
-        en: "Interface prototypes (Figma, Excalidraw)",
+        pt: "Levantamento, análise e documentação de requisitos, com detalhamento de demandas no Jira",
+        en: "Requirements gathering, analysis and documentation, with task breakdown in Jira",
       },
       {
-        pt: "Documentação técnica de módulos e fluxos",
-        en: "Technical documentation of modules and flows",
+        pt: "Reuniões com clientes, prototipação (Figma, Excalidraw) e documentos para aprovação",
+        en: "Client meetings, prototyping (Figma, Excalidraw) and documents for approval",
       },
       {
-        pt: "Integração front-end com APIs REST",
-        en: "Front-end integration with REST APIs",
+        pt: "Validação de entregas, investigação de problemas críticos e hotfixes",
+        en: "Delivery validation, critical issue investigation and hotfixes",
       },
       {
-        pt: "Componentes reutilizáveis e padronização de interfaces",
-        en: "Reusable components and interface standardization",
+        pt: "Pipelines de CI/CD com Azure DevOps",
+        en: "CI/CD pipelines with Azure DevOps",
       },
-      { pt: "Metodologias ágeis", en: "Agile methodologies" },
+      {
+        pt: "Internacionalização (i18n) do front-end",
+        en: "Front-end internationalization (i18n)",
+      },
+      {
+        pt: "Skills e agentes de IA para automação, prototipação e documentação",
+        en: "AI skills and agents for automation, prototyping and documentation",
+      },
     ],
   },
   {
@@ -214,22 +221,25 @@ export const education: EducationEntry[] = [
 export const skillGroups: SkillGroupData[] = [
   {
     label: { pt: "Frontend", en: "Frontend" },
-    skills: ["React", "React Native", "TypeScript", "JavaScript", "HTML", "CSS"],
+    skills: ["React", "React Native", "TypeScript", "JavaScript", "HTML", "CSS", "i18n"],
   },
   {
     label: { pt: "Backend", en: "Backend" },
-    skills: ["Node.js", "C# / .NET", "REST API", "Java"],
+    skills: ["Node.js", "REST API", "Java"],
   },
   {
     label: { pt: "Ferramentas & Práticas", en: "Tools & Practices" },
     skills: [
       "Git",
+      "Azure DevOps",
+      "Jira",
       "Figma",
       "Excalidraw",
       "Scrum / Ágil",
       "WordPress",
       "SEO",
       "Web Scraping",
+      "IA / AI Agents",
     ],
   },
 ];
