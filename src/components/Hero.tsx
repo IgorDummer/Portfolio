@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { profile, hero } from "@/content/content";
+import Typewriter from "./Typewriter";
 import { GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
 
 export default function Hero() {
@@ -13,19 +14,18 @@ export default function Hero() {
       id="top"
       className="relative mx-auto flex min-h-[70vh] max-w-5xl flex-col justify-center px-6 pt-16 pb-8"
     >
-      <div className="rise grid items-center gap-10 sm:grid-cols-[1fr_auto]">
+      <div className="grid items-center gap-10 sm:grid-cols-[1fr_auto]">
         <div>
           <p className="eyebrow mb-6">
-            <span className="accent">$</span> {t(hero.prompt)}
-            <span className="caret ml-1 align-middle" />
+            <span className="accent">$</span> <Typewriter phrases={[t(hero.prompt)]} delay={300} speed={70} />
           </p>
 
           <h1 className="font-display text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
-            {profile.name}
+            <Typewriter phrases={[profile.name]} delay={900} speed={55} />
           </h1>
 
           <p className="mt-4 font-mono text-lg text-accent sm:text-xl">
-            {t(profile.title)}
+            <Typewriter phrases={hero.roles.map(t)} delay={1700} caret="always" />
           </p>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
@@ -63,6 +63,13 @@ export default function Hero() {
         <div className="order-first sm:order-last">
           <div className="relative h-40 w-40 sm:h-52 sm:w-52">
             <div className="absolute -inset-2 rounded-full border border-accent/20" />
+            <svg
+              aria-hidden
+              viewBox="0 0 100 100"
+              className="ring-draw absolute -inset-2 overflow-visible"
+            >
+              <circle cx="50" cy="50" r="49.8" pathLength="1" />
+            </svg>
             <Image
               src={profile.photo}
               alt={profile.name}

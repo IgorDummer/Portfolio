@@ -10,12 +10,32 @@ export default function Nav() {
   const { t, lang, toggle } = useLanguage();
   const { theme, toggle: toggleTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
+  const [current, setCurrent] = useState("");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 16);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Highlight the section crossing the middle of the viewport.
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const { id } = entry.target;
+          if (entry.isIntersecting) setCurrent(id);
+          else setCurrent((prev) => (prev === id ? "" : prev));
+        }
+      },
+      { rootMargin: "-50% 0px -50% 0px" },
+    );
+    for (const item of nav) {
+      const el = document.getElementById(item.id);
+      if (el) observer.observe(el);
+    }
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -40,7 +60,10 @@ export default function Nav() {
               <li key={item.id}>
                 <a
                   href={`#${item.id}`}
-                  className="font-mono text-sm text-muted transition-colors hover:text-text"
+                  aria-current={current === item.id ? "location" : undefined}
+                  className={`font-mono text-sm transition-colors hover:text-text ${
+                    current === item.id ? "text-accent" : "text-muted"
+                  }`}
                 >
                   {t(item.label)}
                 </a>

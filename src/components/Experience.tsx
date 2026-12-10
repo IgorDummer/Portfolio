@@ -11,6 +11,7 @@ function ExperienceItem({ entry }: { entry: ExperienceEntry }) {
       {/* Timeline rail + node */}
       <span className="absolute left-0 top-2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-accent ring-4 ring-bg" />
       <span className="absolute left-0 top-2 h-full w-px -translate-x-1/2 bg-border" />
+      <span className="rail-fill absolute left-0 top-2 h-full w-px bg-accent" />
 
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h3 className="font-display text-xl font-semibold">

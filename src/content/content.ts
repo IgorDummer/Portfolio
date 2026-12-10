@@ -50,6 +50,13 @@ export const profile = {
 };
 
 export const hero = {
+  // Typed in turn under the name, ending back on the title.
+  roles: [
+    profile.title,
+    { pt: "React + TypeScript", en: "React + TypeScript" },
+    { pt: "Liderança técnica", en: "Technical leadership" },
+    profile.title,
+  ] as Localized[],
   tagline: {
     pt: "Construo interfaces para sistemas corporativos com React e TypeScript.",
     en: "I build interfaces for enterprise systems with React and TypeScript.",
